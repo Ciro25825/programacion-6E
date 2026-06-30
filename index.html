@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Feria de Ciencias Ipet 57</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#eef5ff;
+color:#222;
+}
+
+header{
+background:linear-gradient(90deg,#0f62fe,#42a5f5);
+color:white;
+text-align:center;
+padding:40px;
+}
+
+header h1{
+font-size:45px;
+}
+
+header p{
+margin-top:10px;
+font-size:20px;
+}
+
+nav{
+display:flex;
+justify-content:center;
+gap:20px;
+padding:20px;
+background:white;
+position:sticky;
+top:0;
+box-shadow:0 2px 10px rgba(0,0,0,.2);
+z-index:100;
+}
+
+nav button{
+padding:12px 25px;
+border:none;
+background:#0f62fe;
+color:white;
+border-radius:8px;
+cursor:pointer;
+font-size:17px;
+transition:.3s;
+}
+
+nav button:hover{
+background:#0847b8;
+transform:scale(1.05);
+}
+
+section{
+padding:50px 10%;
+}
+
+.proyecto{
+background:white;
+margin-bottom:50px;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.proyecto h2{
+color:#0f62fe;
+margin-bottom:15px;
+}
+
+.proyecto img{
+width:100%;
+max-width:600px;
+display:block;
+margin:auto;
+border-radius:10px;
+margin-bottom:20px;
+}
+
+video{
+width:100%;
+max-width:700px;
+display:block;
+margin:auto;
+border-radius:10px;
+}
+
+footer{
+background:#0f62fe;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<h1>🔬 Feria de Ciencias 2026</h1>
+
+<p>Presentación de nuestros proyectos científicos Programacion III</p>
+
+</header>
+
+<nav>
+
+<button onclick="ir('proyecto1')">Fit Traker</button>
+
+<button onclick="ir('proyecto2')">Observador</button>
+
+<button onclick="ir('proyecto3')">Pagina web Jugueteria</button>
+
+</nav>
+
+<section id="proyecto1">
+
+<div class="proyecto">
+
+<h2>FIT Traker</h2>
+
+<p>
+APP para guiar el progreso diario de cada persona y gestionar rutinas, avances, alimentación relacionado con el entrenamiento personalizado.
+</p> <br>
+
+<img src="./img/GIM.jpg" alt="Proyecto 1">
+
+<video controls>
+<source src="./img/WhatsApp Video 2026-06-30 at 9.24.13 AM (1).mp4" type="video/mp4">
+Tu navegador no soporta video.
+</video>
+
+</div>
+
+</section>
+
+<section id="proyecto2">
+
+<div class="proyecto">
+
+<h2>El Observador</h2>
+
+<p>
+APP que detecta objetos cercanos mediante una camara para evitar posibles accidentes y guiar a una persona no vidente.
+</p>
+
+<img src="./img/proyectoia.jpg" alt="Proyecto 2">
+
+<video controls>
+<source src="videos/proyecto2.mp4" type="video/mp4">
+Tu navegador no soporta video.
+</video>
+
+</div>
+
+</section>
+
+<section id="proyecto3">
+
+<div class="proyecto">
+
+<h2>Tienda online Jugueteria</h2>
+
+<p>
+Tienda online, inspirada en Sanrio, cuenta con catalogo de productos, novedades y colecciones. Con la opcion de que el cliente elija los productos y se guarden en un carrito, donde al finalizar se envian al whatsapp del dueño.
+</p>
+<br>
+
+<img src="./img/proy2.png" alt="Proyecto 3">
+
+<video controls>
+<source src="./img/WhatsApp Video 2026-06-30 at 10.12.00 AM.mp4" type="video/mp4">
+Tu navegador no soporta video.
+</video>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>Feria de Ciencias 2026</h3>
+
+<p>Desarrollado por los alumnos de Programacion III 6° E</p>
+
+</footer>
+
+<script>
+
+function ir(id){
+
+document.getElementById(id).scrollIntoView({
+behavior:"smooth"
+});
+
+}
+
+</script>
+
+</body>
+</html>
